@@ -19,22 +19,31 @@ Toutes tes données restent dans l'espace de stockage privé de l'application, s
 - tes vols (date, site, durée, altitudes, notes) ;
 - tes traces GPS importées ou enregistrées en vol ;
 - ton matériel et ses contrôles ;
-- tes formations et ton journal de sécurité ;
-- tes routes planifiées et tes notes de site ;
+- tes cours et stages (SIV, par exemple) et ton journal de sécurité ;
+- ta progression dans la partie Formation (leçons lues, quiz, essais d'exercices, vols en autonomie) ;
+- tes sites épinglés et tes notes de site ;
 - ton profil de pilote (nom, licence, seuils de récence) et tes réglages, y compris les seuils que tu ajustes par site.
+
+Les widgets et l'affichage du vol sur l'écran verrouillé lisent un résumé que l'application écrit sur le même appareil.
 
 Rien de tout cela n'est transmis à l'éditeur de l'application. Nous n'y avons pas accès et ne pouvons pas le consulter.
 
 ## Localisation
 
-Paraguide demande l'accès à ta position pour deux usages, et uniquement lorsque tu les déclenches :
+Paraguide demande l'accès à ta position pour :
 
-- **détecter le site de décollage** où tu te trouves, afin d'afficher les conditions correspondantes ;
-- **enregistrer ta trace GPS** pendant un vol, y compris écran éteint ou application en arrière-plan — c'est la raison du mode d'arrière-plan « localisation ».
+- **reconnaître le site de décollage** où tu te trouves, proposer les sites proches de toi et afficher leur distance ;
+- **enregistrer ta trace GPS** pendant un vol que tu as lancé, y compris écran éteint ou application en arrière-plan. C'est la seule utilisation en arrière-plan.
 
-Ta position est utilisée sur l'appareil et enregistrée avec le vol concerné. Elle n'est envoyée à aucun serveur nous appartenant. Tu peux refuser l'accès à la localisation : l'application reste utilisable, seules ces deux fonctions sont désactivées.
+Ta position est utilisée sur l'appareil, et la trace est enregistrée avec le vol concerné. Elle n'est envoyée à aucun serveur nous appartenant. Tu peux refuser l'accès à la localisation : l'application reste utilisable, sans ces fonctions.
 
-Paraguide utilise également le baromètre de l'iPhone pour mesurer l'altitude et le vario pendant un enregistrement.
+## Capteurs de mouvement
+
+Pendant un enregistrement, Paraguide utilise le baromètre de l'iPhone pour mesurer l'altitude et le vario. Avec ton accord (« Mouvement et forme »), l'application reconnaît aussi un trajet en voiture ou en navette, pour ne pas le prendre pour un décollage. Ces données restent sur l'appareil.
+
+## Abonnements
+
+Les abonnements Paraguide Pro et l'essai gratuit passent par l'App Store d'Apple. Le paiement, la facturation et le renouvellement sont traités par Apple, selon sa [politique de confidentialité](https://www.apple.com/legal/privacy/). L'application reçoit seulement l'état de ton abonnement, vérifié sur l'appareil. Nous ne recevons ni ton nom, ni ton adresse e-mail, ni tes moyens de paiement. Tu gères ou résilies ton abonnement dans les réglages de l'App Store.
 
 ## Services tiers contactés
 
@@ -59,11 +68,7 @@ Si tu actives les alertes pour un site, elles sont **planifiées localement par 
 
 L'exportation d'une sauvegarde crée un fichier JSON contenant tes données. Ce fichier va **là où tu l'envoies** — AirDrop, Fichiers, iCloud Drive, courriel. Ce transfert est ton choix et sort du cadre de l'application.
 
-Le dossier Documents de Paraguide est visible dans l'app Fichiers afin que tu puisses accéder à tes sauvegardes. De même, les cartes de vol partagées ne sont partagées que si tu utilises explicitement le bouton de partage.
-
-## Cartes
-
-Les fonds de carte sont fournis par **Apple MapKit**, intégré au système. L'affichage d'une carte suit la politique de confidentialité d'Apple.
+Le dossier Documents de Paraguide est visible dans l'app Fichiers afin que tu puisses accéder à tes sauvegardes. Les traces de vol (IGC), les cartes de vol et les vidéos ne sont partagées que si tu utilises le bouton de partage.
 
 ## Conservation et suppression
 
