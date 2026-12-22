@@ -4,7 +4,7 @@ title: Politique de confidentialité — Paraguide
 
 # Politique de confidentialité
 
-**Dernière mise à jour : 11 août 2026**
+**Dernière mise à jour : 22 décembre 2026**
 
 Paraguide est une application de vol libre pour iPhone. Elle fonctionne **entièrement sur ton appareil**. Il n'y a ni compte, ni serveur, ni analytique, ni publicité, ni traçage.
 
@@ -38,14 +38,18 @@ Paraguide utilise également le baromètre de l'iPhone pour mesurer l'altitude e
 
 ## Services tiers contactés
 
-Paraguide interroge deux services publics pour obtenir la météo. Ces requêtes contiennent **des coordonnées géographiques**, mais aucun identifiant, aucun compte et rien qui te désigne personnellement :
+Pour la météo, l'espace aérien, le relief et les lieux, Paraguide interroge les services publics ci-dessous. Ces requêtes contiennent au plus **des coordonnées géographiques** (celles d'un site, d'un point de la carte ou d'une zone de relief) ou le **nom d'un lieu saisi dans la recherche**, jamais d'identifiant ni de compte :
 
 | Service | Ce qui est envoyé | Pourquoi |
 |---|---|---|
-| [Open-Meteo](https://open-meteo.com/en/terms) | coordonnées d'un site | prévisions météo et données d'altitude du terrain |
-| [RainViewer](https://www.rainviewer.com/privacy.html) | requête de tuiles radar | imagerie radar de précipitations |
+| [Open-Meteo](https://open-meteo.com/en/terms) | coordonnées d'un site ou d'un point | prévisions météo, archives météo d'un vol passé, neige |
+| [MétéoSuisse](https://www.meteosuisse.admin.ch) (data.geo.admin.ch) | téléchargement d'un fichier public, sans coordonnées | mesures en direct des stations SwissMetNet |
+| [FSVL / SHV](https://www.shv-fsvl.ch) (airspace.shv-fsvl.ch) | téléchargement de fichiers publics, sans coordonnées | espaces aériens et zones de faune en Suisse |
+| [swisstopo](https://www.swisstopo.admin.ch) (geo.admin.ch) | tuiles d'une zone, coordonnées d'un point | relief 3D, photos aériennes, noms de lieux en Suisse |
+| [Copernicus DEM](https://registry.opendata.aws/copernicus-dem/) (stockage AWS Open Data) | tuiles d'une zone | relief lointain autour des sites |
+| [Apple](https://www.apple.com/legal/privacy/) | coordonnées d'un point, recherche d'un lieu, affichage des cartes | nom d'un lieu (hors de Suisse ou en secours), recherche de lieux, fonds de carte |
 
-Comme pour toute requête sur Internet, ces services voient l'adresse IP depuis laquelle la requête part. Leur usage de cette information relève de leur propre politique de confidentialité, accessible par les liens ci-dessus. Les prévisions récupérées sont mises en cache sur ton appareil afin de limiter le nombre de requêtes.
+Comme pour toute requête sur Internet, ces services voient l'adresse IP depuis laquelle la requête part. Leur usage de cette information relève de leur propre politique de confidentialité. Les données récupérées (prévisions, espace aérien, relief) sont mises en cache sur ton appareil afin de limiter le nombre de requêtes.
 
 ## Notifications
 
